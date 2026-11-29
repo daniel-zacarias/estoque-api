@@ -8,7 +8,7 @@
         <groupId>org.springframework.boot</groupId>
         <artifactId>spring-boot-starter-parent</artifactId>
         <!-- ADR-002: linha 4.1.x. Confira o patch mais recente em start.spring.io -->
-        <version>4.1.1</version>
+        <version>4.2.0</version>
         <relativePath/>
     </parent>
 
@@ -23,7 +23,7 @@
         <jspecify.version>1.0.0</jspecify.version>
         <archunit.version>1.4.1</archunit.version>
         <!-- springdoc 3.x é a linha compatível com Spring Boot 4 -->
-        <springdoc.version>3.2.0</springdoc.version>
+        <springdoc.version>3.2.1</springdoc.version>
 
         <!-- Overrides de segurança sobre o BOM do Boot 4.1.1 (scan Trivy 2026-11-19).
              REMOVA quando o Boot trouxer versões iguais ou mais novas. -->
