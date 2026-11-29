@@ -12,7 +12,7 @@ RUN --mount=type=cache,target=/root/.m2 mvn -B -q package -DskipTests \
  && java -Djarmode=tools -jar target/app.jar extract --layers --launcher --destination extracted
 
 # ---- runtime ----
-FROM eclipse-temurin:25-jre@sha256:945247f9d092703e0c6be92243ef3c51640229e23ab34d353c8dcdc73e6cd4e6
+FROM eclipse-temurin:25-jre@sha256:4ed132f6832e9804b123e89a849a7b4502756ae64a4ee08ebab939d9d5d0a9fa
 RUN groupadd --system app && useradd --system --gid app --no-create-home app
 WORKDIR /app
 # Camadas da menos para a mais volátil: rebuilds só trocam a última
